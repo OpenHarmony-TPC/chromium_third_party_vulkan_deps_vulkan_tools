@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Vulkan-Tools",
+        "License": "Apache-2.0",
+        "License File": "LICENSE.txt",
+        "Version Number": "48b5d246b2d0b1a41ee7ea1b69525ae7bb38a2ae",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://github.com/KhronosGroup/Vulkan-Tools@48b5d246b2d0b1a41ee7ea1b69525ae7bb38a2ae",
+        "Description": "第三方软件vulkan-tools，Vulkan工具集"
+    }
+]
